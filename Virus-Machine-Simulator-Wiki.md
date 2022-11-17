@@ -49,6 +49,8 @@ python3 -m filename
 ```
 Where "filename" will be the name we have given to the modified template file.
 
+![Execution of the python file from the terminal](python_terminal_exec.png)
+
 ## JSON file
 
 For this mode we proceed in a similar way. With the difference that we will have to copy a JSON file template. Some of these are located in the "json/in" directory. We can copy one of these templates and edit it to suit our problem. As for the previous run, we copy the template from the "templates" directory. This time we only need the last 4 lines, so we can delete the rest and modify line 5 to include the location where our new JSON template is located. It should look something like this.
