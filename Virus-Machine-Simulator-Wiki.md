@@ -53,9 +53,9 @@ Where "filename" will be the name we have given to the modified template file.
 
 ## JSON file
 
-For this mode we proceed in a similar way. With the difference that we will have to copy a JSON file template. Some of these are located in the "json/in" directory. We can copy one of these templates and edit it to suit our problem. As for the previous run, we copy the template from the "templates" directory. This time we only need the last 4 lines, so we can delete the rest and modify line 5 to include the location where our new JSON template is located. It should look something like this.
+For this mode we proceed in a similar way. With the difference that we will have to copy a JSON file template. Some of these are located in the "json/in" directory. We can copy one of these templates and edit it to suit our problem. As for the previous run, we copy the template from the "templates" directory. This time we only need the last 4 lines, so we can delete the rest and modify line 6 to include the location where our new JSON template is located. It should look something like this.
 
-![JSON problem example]()
+![JSON problem example](json_exec_terminal.png)
 
 For the execution we proceed in the same way as in the previous occasion. With the command
 ```shell
@@ -69,16 +69,16 @@ To run the simulator with UI we will use the following command from the main pro
 python3 -m VirusMachineSimulator
 ```
 
-![figure]()
+![figure](ui_1.png)
 
 On the left side of the interface we have the file selector. 
 
-![figure]().
+![figure](ui_2.png).
 
 
 Once we select the problem, we can see to the right the graph representing the structure of the chosen Virus Machine. Below is the name of the file and further down we have the execute problem button.
 
-![figure]()
+![figure](ui_3.png)
 
 
 By pressing the "RUN" button, we will get the results.
